@@ -2,7 +2,9 @@ import { Component } from '@angular/core';
 import { RATINGS, repoUrl, siteUrl, STUDENTS, type Student } from './students-2026.data';
 
 const FIRST = 'Olexandra680';
-const cvRank = (s: Student) => (s.github === FIRST ? -1 : s.cvDone === 'plus' ? 0 : s.cvDone ? 1 : 2);
+const MEDAL_ORDER = ['platinum', 'gold', 'silver', 'bronze'];
+const medalRank = (s: Student) => (s.rating ? MEDAL_ORDER.indexOf(s.rating) : MEDAL_ORDER.length);
+const cvRank =(s: Student) => (s.github === FIRST ? -1 : s.cvDone === 'plus' ? 0 : s.cvDone ? 1 : 2);
 
 @Component({
 	selector: 'app-students-2026',
@@ -20,8 +22,10 @@ export class Students2026 {
 		},
 		{ medal: RATINGS.gold.medal, title: 'Золото', text: 'сторінки застосунку працюють.' },
 	];
-	/** Sherepera Oleksandra pinned first; then CV check with plus, then plain check, then the rest; each group A–Z by name. */
-	readonly students = [...STUDENTS].sort((a, b) => cvRank(a) - cvRank(b) || a.name.localeCompare(b.name));
+	/** Medal first (gold, silver, bronze, none); within a medal Sherepera Oleksandra pinned, then CV with plus, then plain check, then the rest; A–Z by name. */
+	readonly students = [...STUDENTS].sort(
+		(a, b) => medalRank(a) - medalRank(b) || cvRank(a) - cvRank(b) || a.name.localeCompare(b.name),
+	);
 	readonly ratings = RATINGS;
 	readonly repoUrl = repoUrl;
 	readonly siteUrl = siteUrl;

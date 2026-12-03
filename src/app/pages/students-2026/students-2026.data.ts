@@ -31,7 +31,7 @@ export const STUDENTS: Student[] = [
 		github: 'artosich',
 		cv: 'bekterev-oleksandr.itkamianets.com',
 		cvDone: true,
-		rating: 'silver',
+		rating: 'gold',
 		app: { repo: 'mysport.itkamianets.com', title: 'MySport' },
 	},
 	{
@@ -115,7 +115,7 @@ export const STUDENTS: Student[] = [
 		github: 'Sant1agoAm1gos',
 		cv: 'oleksandr-skyrdenko.itkamianets.com',
 		cvDone: true,
-		rating: 'silver',
+		rating: 'gold',
 		app: { repo: 'yump.itkamianets.com', title: 'YUMP' },
 	},
 	{
