@@ -56,7 +56,7 @@ export const STUDENTS: Student[] = [
 		cv: 'furman-kamila.itkamianets.com',
 		cvDone: true,
 		rating: 'gold',
-		app: { repo: 'tattoo.itkamianets.com', title: 'Tattoo' },
+		app: { repo: 'tattoo.itkamianets.com', title: 'Tattoo', done: true },
 	},
 	{
 		name: 'Khmeliovska Daria',
@@ -131,7 +131,7 @@ export const STUDENTS: Student[] = [
 		github: 'kate1rina19',
 		cv: 'tarasenko-kateryna.itkamianets.com',
 		cvDone: true,
-		rating: 'silver',
-		app: { repo: 'math.itkamianets.com', title: 'Math' },
+		rating: 'gold',
+		app: { repo: 'math.itkamianets.com', title: 'Math', done: true },
 	},
 ];
