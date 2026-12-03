@@ -60,6 +60,16 @@
               <dd>
                 <a [href]="repoUrl(app.repo)" target="_blank" rel="noopener">Репозиторій</a>
                 <a [href]="siteUrl(app.repo)" target="_blank" rel="noopener">Сайт</a>
+                @if (app.done) {
+                  <span
+                    class="done"
+                    [class.plus]="app.done === 'plus'"
+                    role="img"
+                    [attr.aria-label]="app.done === 'plus' ? 'Завершено з доповненнями' : 'Завершено'"
+                    [title]="app.done === 'plus' ? 'Завершено з доповненнями' : 'Завершено'"
+                    >{{ app.done === 'plus' ? '✓+' : '✓' }}</span
+                  >
+                }
               </dd>
             } @else {
               <dd class="empty">Ще не створено</dd>

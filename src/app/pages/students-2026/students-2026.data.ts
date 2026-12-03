@@ -7,7 +7,7 @@ export interface Student {
 	/** CV website repo, the repo name is also its domain. */
 	cv: string;
 	/** Application project, the repo name is also its domain. */
-	app?: { repo: string; title: string };
+	app?: { repo: string; title: string; /** Application is completed. */ done?: boolean | 'plus' };
 	rating?: Rating;
 	/** CV website is completed. */
 	cvDone?: boolean | 'plus';
@@ -32,7 +32,7 @@ export const STUDENTS: Student[] = [
 		cv: 'bekterev-oleksandr.itkamianets.com',
 		cvDone: true,
 		rating: 'gold',
-		app: { repo: 'mysport.itkamianets.com', title: 'MySport' },
+		app: { repo: 'mysport.itkamianets.com', title: 'MySport', done: true },
 	},
 	{
 		name: 'Bodyk Maksym',
@@ -116,7 +116,7 @@ export const STUDENTS: Student[] = [
 		cv: 'oleksandr-skyrdenko.itkamianets.com',
 		cvDone: true,
 		rating: 'gold',
-		app: { repo: 'yump.itkamianets.com', title: 'YUMP' },
+		app: { repo: 'yump.itkamianets.com', title: 'YUMP', done: 'plus' },
 	},
 	{
 		name: 'Tarasenko Kateryna',

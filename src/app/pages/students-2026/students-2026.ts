@@ -4,6 +4,7 @@ import { RATINGS, repoUrl, siteUrl, STUDENTS, type Student } from './students-20
 const FIRST = 'Olexandra680';
 const MEDAL_ORDER = ['platinum', 'gold', 'silver', 'bronze'];
 const medalRank = (s: Student) => (s.rating ? MEDAL_ORDER.indexOf(s.rating) : MEDAL_ORDER.length);
+const appRank = (s: Student) => (s.app?.done === 'plus' ? 0 : s.app?.done ? 1 : 2);
 const cvRank =(s: Student) => (s.github === FIRST ? -1 : s.cvDone === 'plus' ? 0 : s.cvDone ? 1 : 2);
 
 @Component({
@@ -22,9 +23,9 @@ export class Students2026 {
 		},
 		{ medal: RATINGS.gold.medal, title: 'Золото', text: 'сторінки застосунку працюють.' },
 	];
-	/** Medal first (gold, silver, bronze, none); within a medal Sherepera Oleksandra pinned, then CV with plus, then plain check, then the rest; A–Z by name. */
+	/** Medal first (gold, silver, bronze, none); within a medal Sherepera Oleksandra pinned, then CV with plus, then plain check, then the rest; then app check the same way; A–Z by name. */
 	readonly students = [...STUDENTS].sort(
-		(a, b) => medalRank(a) - medalRank(b) || cvRank(a) - cvRank(b) || a.name.localeCompare(b.name),
+		(a, b) => medalRank(a) - medalRank(b) || cvRank(a) - cvRank(b) || appRank(a) - appRank(b) || a.name.localeCompare(b.name),
 	);
 	readonly ratings = RATINGS;
 	readonly repoUrl = repoUrl;
