@@ -27,6 +27,14 @@ export const siteUrl = (repo: string) => `https://${repo}`;
 
 export const STUDENTS: Student[] = [
 	{
+		name: 'Alexeenko Rostislav',
+		github: 'SilverGH1',
+		cv: 'rostislav-alexeenko.itkamianets.com',
+		cvDone: true,
+		rating: 'gold',
+		app: { repo: 'forge.itkamianets.com', title: 'Forge', done: true },
+	},
+	{
 		name: 'Bekterev Oleksandr',
 		github: 'artosich',
 		cv: 'bekterev-oleksandr.itkamianets.com',
@@ -47,7 +55,7 @@ export const STUDENTS: Student[] = [
 		github: 'Kamila-k2',
 		cv: 'furman-kamila.itkamianets.com',
 		cvDone: true,
-		rating: 'bronze',
+		rating: 'gold',
 		app: { repo: 'tattoo.itkamianets.com', title: 'Tattoo' },
 	},
 	{
@@ -67,8 +75,8 @@ export const STUDENTS: Student[] = [
 		github: 'Kushnir-Daniil',
 		cv: 'kushnir-daniil.itkamianets.com',
 		cvDone: 'plus',
-		rating: 'silver',
-		app: { repo: 'cyber-detective.itkamianets.com', title: 'Cyber Detective' },
+		rating: 'gold',
+		app: { repo: 'cyber-detective.itkamianets.com', title: 'Cyber Detective', done: true },
 	},
 	{
 		name: 'Liashuk Nikita',
@@ -88,8 +96,8 @@ export const STUDENTS: Student[] = [
 		github: 'olinykkostia',
 		cv: 'kostia-oliinyk.itkamianets.com',
 		cvDone: true,
-		rating: 'silver',
-		app: { repo: 'spotsport.itkamianets.com', title: 'SpotSport' },
+		rating: 'gold',
+		app: { repo: 'spotsport.itkamianets.com', title: 'SpotSport', done: true },
 	},
 	{
 		name: 'Poliuliak Maksim',
@@ -107,8 +115,8 @@ export const STUDENTS: Student[] = [
 		github: 'Olexandra680',
 		cv: 'oleksandra-sherepera.itkamianets.com',
 		cvDone: 'plus',
-		rating: 'silver',
-		app: { repo: 'sceneseek.itkamianets.com', title: 'SceneSeek' },
+		rating: 'gold',
+		app: { repo: 'sceneseek.itkamianets.com', title: 'SceneSeek', done: 'plus' },
 	},
 	{
 		name: 'Skyrdenko Oleksandr',
