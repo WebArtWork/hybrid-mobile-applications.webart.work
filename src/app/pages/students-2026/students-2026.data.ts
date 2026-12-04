@@ -62,7 +62,9 @@ export const STUDENTS: Student[] = [
 		name: 'Khmeliovska Daria',
 		github: 'drswks',
 		cv: 'khmeliovska-daria.itkamianets.com',
-		app: { repo: 'hairlab.itkamianets.com', title: 'HairLab' },
+		cvDone: true,
+		rating: 'gold',
+		app: { repo: 'hairlab.itkamianets.com', title: 'HairLab', done: true },
 	},
 	{
 		name: 'Korennyi Yurii',
@@ -89,7 +91,8 @@ export const STUDENTS: Student[] = [
 		name: 'Melnyk Dmytro',
 		github: 'DmitroMELNYK',
 		cv: 'melnyk-dmytro.itkamianets.com',
-		app: { repo: 'callout.itkamianets.com', title: 'Callout' },
+		rating: 'silver',
+		app: { repo: 'callout.itkamianets.com', title: 'Callout', done: true },
 	},
 	{
 		name: 'Oliinyk Kostia',
