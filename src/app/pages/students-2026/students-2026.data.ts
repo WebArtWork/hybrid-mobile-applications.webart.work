@@ -47,8 +47,8 @@ export const STUDENTS: Student[] = [
 		github: 'SakuraByte',
 		cv: 'bodyk-maksym.itkamianets.com',
 		cvDone: true,
-		rating: 'bronze',
-		app: { repo: 'obsidian-ai-hub.itkamianets.com', title: 'Obsidian AI Hub' },
+		rating: 'gold',
+		app: { repo: 'obsidian-ai-hub.itkamianets.com', title: 'Obsidian AI Hub', done: true },
 	},
 	{
 		name: 'Furman Kamila',
