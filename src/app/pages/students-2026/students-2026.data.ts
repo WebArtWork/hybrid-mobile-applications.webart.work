@@ -91,7 +91,8 @@ export const STUDENTS: Student[] = [
 		name: 'Melnyk Dmytro',
 		github: 'DmitroMELNYK',
 		cv: 'melnyk-dmytro.itkamianets.com',
-		rating: 'silver',
+		cvDone: true,
+		rating: 'gold',
 		app: { repo: 'callout.itkamianets.com', title: 'Callout', done: true },
 	},
 	{
