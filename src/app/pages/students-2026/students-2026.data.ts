@@ -84,7 +84,7 @@ export const STUDENTS: Student[] = [
 		name: 'Liashuk Nikita',
 		github: 'lyashuknk69',
 		cv: 'liashuk-nikita.itkamianets.com',
-		rating: 'bronze',
+		rating: 'gold',
 		app: { repo: 'fpv.itkamianets.com', title: 'FPV Drone Academy' },
 	},
 	{
